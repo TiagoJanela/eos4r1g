@@ -29,7 +29,8 @@
       "data_license": "NOASSERTION",
       "data_license_basis": "unrecorded",
       "evidence": "fit/README.md: final model trained on all of richter2017.csv (280 compounds, 107 actives); this replaces the old 'PROVISIONAL' caveat",
-      "note": "Richter et al. 2017 accumulation set, as processed by Ersilia (ai2050-mtb-penetration). fit/README.md confirms that this file trained the model. The 49 rows come from table 6 of the paper (checked 2026-12-24). Three repeated rows were removed when the tables were joined. Descriptors: CheMeleon (eos9o72) and RDKit."
+      "note": "Richter et al. 2017 accumulation set, as processed by Ersilia (ai2050-mtb-penetration). fit/README.md confirms that this file trained the model. The 49 rows come from table6.csv in the source repository, which is Supplementary Table 7 of the paper. Ampicillin is in the file twice, with both labels. Three repeated rows were removed when the tables were joined. Descriptors: CheMeleon (eos9o72) and RDKit.",
+      "confidence": "high"
     }
   ],
   "migration": {
